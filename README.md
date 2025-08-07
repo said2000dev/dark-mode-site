@@ -20,7 +20,7 @@ Typographix is a responsive, modern front-end landing page built with HTML, CSS,
 ## 🚀 Live Demo
 
 > You can view the live site here:  
-**[https://your-said2000dev.github.io/dark-mode-site/](https://your-said2000dev.github.io/dark-mode-site/)
+**[https://said2000dev.github.io/dark-mode-site//](https://said2000dev.github.io/dark-mode-site//)
 
 ---
 
